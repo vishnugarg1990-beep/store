@@ -1,0 +1,66 @@
+.prTitle {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    font-size: 23px;
+    height:30px;
+    color: #3F51B5;
+}
+  .catText{
+    color: #f00;
+    text-transform: capitalize;
+}
+
+.card-text1 {   overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;}
+ .productContainer  .card img {
+    height: 120px;
+    object-fit: contain;
+}
+
+.searchBox {
+    position: relative;
+    width: 330px;
+}
+
+.fs-40 {font-size:30px;}
+
+   .searchBox  input{
+    border-radius: 0;
+    height: 40px;
+    width:100%;
+}
+
+  .searchBox .btn {
+    position: absolute;
+    right: 0;
+    border-radius: 0;
+    height: 40px;
+}
+
+a.btn-primary {
+    background: #009688;
+    border: none;
+    border-radius: 0;
+    padding: 11px 20px;
+}
+
+.countsBox  {
+    margin: 0 auto 0;
+    display: table;
+    background: #2196F3;
+    padding: 8px 30px;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 24px;
+}
+
+  .countsBox  span {
+    color: rgb(255 229 0) !important;
+}
+
+
+.text-right {text-align: right;}
